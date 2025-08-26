@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="0xdirty" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Saya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      text-align: center;
+      padding: 50px;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 500px;
+      margin: auto;
+    }
+    h1 {
+      color: #333;
+    }
+    .social a {
+      display: inline-block;
+      margin: 10px;
+      text-decoration: none;
+      color: white;
+      background: #0073e6;
+      padding: 10px 20px;
+      border-radius: 8px;
+    }
+    .social a:hover {
+      background: #005bb5;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Halo, Saya [Nama Kamu]</h1>
+    <p>Selamat datang di portofolio saya 🚀</p>
+    <p>Saya seorang [profesi/hobi], tertarik dengan [bidang].</p>
+
+    <h2>Temukan Saya di:</h2>
+    <div class="social">
+      <a href="https://www.instagram.com/0xdirtys?igsh=dnc1ajh6cnN5OHp0" target="_blank">Instagram</a>
+      <a href="https://linkedin.com/in/aimzmekuo69" target="_blank">LinkedIn</a>
+      <a href="https://github.com/aimzmekuo69" target="_blank">GitHub</a>
+    </div>
+  </div>
+</body>
+</html>
